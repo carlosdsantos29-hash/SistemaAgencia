@@ -1,0 +1,73 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carteiras</title>
+
+    <link rel="stylesheet" href="carteira.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Cadastro de Carteira</h2>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>Código</label>
+                <input type="number" id="codigo">
+            </div>
+
+            <div class="form-group">
+                <label>Nome</label>
+                <input type="text" id="nome">
+            </div>
+
+            <div class="form-group">
+                <label>Ativa</label>
+
+                <select id="ativa">
+                    <option value="">Selecione</option>
+                    <option value="Sim">Sim</option>
+                    <option value="Não">Não</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button class="btn" onclick="adicionarCarteira()">
+            Adicionar Carteira
+        </button>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nome</th>
+                    <th>Ativa</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody id="tabelaCarteiras">
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="carteira.js"></script>
+
+</body>
+
+</html>
